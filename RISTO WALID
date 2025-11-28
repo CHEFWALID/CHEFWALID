@@ -1,0 +1,53 @@
+
+  <!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>Risto Walid</title>
+  </head>
+  <body>
+    <!-- HEADER -->
+    <h1>Risto Walid</h1>
+    <p>Meilleur restaurant à khemmiset. Plats marocains et internationaux.</p>
+
+    <hr>
+
+    <!-- MENU -->
+    <h2>Menu</h2>
+
+    <h3>🍗 Tajine de poulet</h3>
+    <p>tajine traditionnel avec citron confit et olives.</p>
+    <p><strong>Prix :</strong> 70 MAD</p>
+
+    <h3>🍖 Couscous royal</h3>
+    <p>Couscous avec viande et légumes frais.</p>
+    <p><strong>Prix :</strong> 85 MAD</p>
+
+    <h3>🍕pezza margharita<h3>
+    <p>pezza avec frommage.</p>
+    <p><strong>prix :</strong> 45 MAD</p>
+    
+    <h3>🌮tacos mixte<h3>
+    <p>tacos avec mixte.</p>
+    <p><strong>prix :</strong> 40 MAD</p>
+    
+    <h3>🍷mchrob ghazi<h3>
+    <p>pepsi.</p>
+    <p><strong>prix :</strong> 10 MAD</p>
+    
+    <h3>🍔chez burger<h3>
+    <p>burger avec viande.</p>
+    <p><strong>prix :</strong> 40 MAD</p>
+
+    <!-- CONTACT -->
+    <h2>Contact</h2>
+    <p><strong>Adresse :</strong> [HAY ALW7DA, khemmiset, Maroc]</p>
+    <p><strong>Téléphone :</strong> +212 7 21 27 16 96</p>
+    <p><strong>WhatsApp :</strong> +212 7 21 27 16 96</p>
+  </body>
+</html>
+<a href="https://wa.me/212721271696text=Salam%20bghit%20ndir%20commande" target="_blank">
+    <button style="padding:10px 20px; border:none; border-radius:8px; background:#25D366; color:white; font-size:16px; cursor:pointer;">
+        طلب عبر الواتساب
+    </button>
+</a>
